@@ -5,10 +5,50 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#183c30">
+  <meta name="description" content="BERBERİM işletme yönetim uygulaması">
+  <link rel="manifest" href="./manifest.json">
   <title>BERBERİM Yönetici</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #f5f0e6;
+      color: #183c30;
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+    .kutu { padding: 30px; }
+    h1 { font-size: 34px; }
+    a {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 16px 25px;
+      background: #183c30;
+      color: #f5f0e6;
+      text-decoration: none;
+      border-radius: 12px;
+      font-weight: bold;
+    }
+  </style>
 </head>
 <body>
-  <h1>BERBERİM</h1>
-  <p>Yönetici uygulaması hazırlanıyor...</p>
+  <div class="kutu">
+    <h1>BERBERİM</h1>
+    <p>Yönetici uygulamasına hoş geldiniz.</p>
+    <a href="https://script.google.com/macros/s/AKfycbxaeywOR1L-_SrXBbkuZ39gtt9sHJkC_DtJXYHVS3jOkDECULxxuwegkn0v9NaQl27EWg/exec?page=login">
+      Yönetici Girişi
+    </a>
+  </div>
+
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", function() {
+        navigator.serviceWorker.register("./service-worker.js");
+      });
+    }
+  </script>
 </body>
 </html>
